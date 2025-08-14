@@ -1,4 +1,4 @@
-//  Keyword utility for keyword-driven tests
+// Keyword utility for keyword-driven tests
 const FlightsPage = require('../pages/FlightsPage');
 
 const keywords = {
